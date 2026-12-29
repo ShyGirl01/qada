@@ -51,3 +51,7 @@ document.getElementById('ajouter').addEventListener('click', () => {
 });
 
 afficher();
+
+document.getElementById('commencer').addEventListener('click', () => {
+    document.getElementById('bienvenue').remove();
+});
